@@ -5,6 +5,7 @@
 - Summary of the multi cloud/hybrid cloud environment and CDN fronting all web traffic.
 # Architecture Components
 - Content Delivery Network (CDN)
+- Edge Security Technologies
 - Public Cloud Providers (GCP, Azure, AWS)
 - Private Cloud / Colocation Facilities
 - Network Security Layers (mTLS, Network Access Lists)
@@ -18,11 +19,12 @@
 - Network security boundaries and controls.
 # Data Flow Overview
 - Flow of web traffic from end users to CDN.
+- Flow of web traffic through edge security and optimization features
 - Flow from CDN to public cloud application endpoints.
 - Flow from CDN to private colocation application endpoints.
 # Network Security Overview
-- High-level use of mTLS between CDN and public clouds.
-- Network Access Lists enabled at public cloud perimeter, restricting access to CDN.
+- High-level use of mTLS between CDN and private/public clouds.
+- Network Access Lists enabled at public cloud perimeter, restricting access to only the CDN.
 - Security boundaries for private cloud connectivity.
 # Deployment Environment
 - Description of the production environment spanning multi cloud and hybrid cloud infrastructures.
